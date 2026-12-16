@@ -1,15 +1,15 @@
 ---
-title:【转载】智驾启航，算法争锋——重庆工商大学第二十五届科技创新文化活动月自动驾驶虚拟仿真竞赛顺利收官
-description：本次第二十五届自动虚拟仿真竞赛为同学们搭建智能驾驶实践平台，通过百度Apollo仿真环境完成城市道路行驶任务，激发学生对算法与工程实践的兴趣。
-published：2026-12-18
-draft：flase
-tags：[转载，自动驾驶，虚拟仿真，百度Apollo,科技创新]
-category：新闻转载
-pinned：false
-author：转载
-licenseName:"All Rights Reserved"
-sourceLink:"https：//impe2014.ctbu.edu.cn/info/1035/11690.htm"
-image："./scene5.jpg"
+title: 【转载】智驾启航，算法争锋——重庆工商大学第二十五届科技创新文化活动月自动驾驶虚拟仿真竞赛顺利收官
+description: 本次第二十五届自动虚拟仿真竞赛为同学们搭建智能驾驶实践平台，通过百度Apollo仿真环境完成城市道路行驶任务，激发学生对算法与工程实践的兴趣。
+published: 2026-12-18
+draft: false
+tags: [转载, 自动驾驶, 虚拟仿真, 百度Apollo, 科技创新]
+category: 新闻转载
+pinned: false
+author: 转载
+licenseName: "All Rights Reserved"
+sourceLink: "https://impe2014.ctbu.edu.cn/info/1035/11690.htm"
+image: "./scene.ipg/scene5.jpg"
 ---
 智驾启航，算法争锋——重庆工商大学第二十五届科技创新文化活动月自动驾驶虚拟仿真竞赛顺利收官
   为搭建智能驾驶方向实践锻炼平台，引导学生主动探索自动驾驶前沿技术，我校第25届科技创新文化活动月特色重点赛事——自动驾驶虚拟仿真竞赛如期举办。本次赛事由汽车人协会带头主办，同时也是中国机器人及人工智能大赛百度Apollo城市道路自动驾驶仿真赛项的校内选拔通道。面向全校全日制本科生开放，吸引了一大批对智能驾驶感兴趣的同学组队参赛，在校园内掀起智驾科创热潮。
